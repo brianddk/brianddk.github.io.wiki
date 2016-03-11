@@ -4,7 +4,7 @@
     * Show how the plugin server works.
     * Show how github server does not.
     * Pull best command from history.
-2. Write wiki post on how this should be on an SSL site.
+2. Write wiki post on how [this should be on an SSL](Publishing-SSH-FP-with-SSL) site.
     * Use GitHub as ex.
 3. Suggest that `dnssec` could be used in lieu of SSL.
     * Use GitHub as ex.
